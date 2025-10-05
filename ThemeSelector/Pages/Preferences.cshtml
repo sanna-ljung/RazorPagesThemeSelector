@@ -1,0 +1,15 @@
+﻿@page
+@model ThemeSelector.Pages.PreferencesModel
+@{
+    <form method="post">
+        <div>
+            <label for="themeSelect">Select Theme:</label>
+            <select id="themeSelect" asp-for="Theme" >
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+            </select>
+        </div>
+        <br>
+        <button type="submit">Save</button>
+    </form>
+}
